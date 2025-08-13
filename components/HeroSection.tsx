@@ -34,24 +34,26 @@ const HeroSection = () => {
           </div>
 
           {/* Buttons */}
-          <div className="flex flex-col sm:flex-row justify-center items-center gap-4 w-full max-w-2xl">
-            <Button
-              className="bg-white text-black font-semibold text-base px-8 py-4 rounded-full shadow-lg 
-                         flex items-center justify-center gap-3 transition-all duration-300 ease-out
-                         hover:bg-gray-100 hover:shadow-xl hover:scale-105 group w-full sm:w-auto min-w-[180px]"
-            >
-              Join the Waitlist
-              <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
-            </Button>
+          {/* Buttons */}
+<div className="flex flex-col sm:flex-row justify-center items-center gap-4">
+  <Button
+    className="bg-white text-black font-semibold text-base px-8 py-4 rounded-full shadow-lg 
+               flex items-center justify-center gap-3 transition-all duration-300 ease-out
+               hover:bg-gray-100 hover:shadow-xl hover:scale-105 group min-w-[180px]"
+  >
+    Join the Waitlist
+    <ArrowRight className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" />
+  </Button>
 
-            <Button
-              variant="outline"
-              className="bg-black/50 border border-gray-700 text-white font-medium text-base px-8 py-4 rounded-full 
-                         backdrop-blur-sm hover:bg-black/70 hover:text-white  transition-all duration-300 w-full sm:w-auto min-w-[180px]"
-            >
-              Learn More
-            </Button>
-          </div>
+  <Button
+    variant="outline"
+    className="bg-black/50 border border-gray-700 text-white font-medium text-base px-8 py-4 rounded-full 
+               backdrop-blur-sm hover:bg-black/70 hover:text-white transition-all duration-300 min-w-[180px]"
+  >
+    Learn More
+  </Button>
+</div>
+
         </div>
       </div>
     </section>

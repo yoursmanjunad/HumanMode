@@ -1,15 +1,15 @@
 import { BentoGridThirdDemo } from "@/components/BentoGridDemo";
+import FooterSection from "@/components/FooterSection";
 import HeroSection from "@/components/HeroSection";
-import TextScrollDemo from "@/components/TextScroll";
-import { WritingText } from "@/components/WritingText";
+import ProblemSection from "@/components/ProblemSection";
 
 export default function Home() {
   return (
     <>
       <HeroSection />
-      <TextScrollDemo />
-      <WritingText text="This is a typing effect demo using React hooks!" />
+      <ProblemSection />
       <BentoGridThirdDemo />
+      <FooterSection/>
     </>
   )
 }

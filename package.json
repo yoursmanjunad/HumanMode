@@ -23,6 +23,7 @@
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-ui-animate": "^5.2.0",
+    "simplex-noise": "^4.0.3",
     "tailwind-merge": "^3.3.1",
     "three": "^0.179.1"
   },
